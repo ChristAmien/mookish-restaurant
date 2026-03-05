@@ -1,0 +1,481 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Réservation - Le MoonKitch</title>
+        <link rel="stylesheet"
+            href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="reservation.css">
+    </head>
+    <body>
+        <!-- Header -->
+        <header>
+            <div class="container header-content">
+                <div class="logo">
+                    <i class="fas fa-utensils"></i>
+                    <div>
+                        <h1>Le MoonKitch</h1>
+                        <p>Cuisine Africaine & internationale</p>
+                    </div>
+                </div>
+                <div class="contact-info">
+                    <p><i class="fas fa-phone"></i> +225 27 21 00 000</p>
+                    <p><i class="fas fa-map-marker-alt"></i> Angré, Cocody,
+                        Abidjan, Côte d'Ivoire</p>
+                    <p><i class="fas fa-clock"></i> Ouvert 7j/7 de 11h30 à
+                        23h</p>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation -->
+        <nav>
+            <div class="container">
+                <ul class="nav-links">
+                    <li><a href="index.html">Accueil</a></li>
+                    <li><a href="menu.html">Notre Menu</a></li>
+                    <li><a href="apropos.html">À Propos</a></li>
+                    <li><a href="reservation.html"
+                            class="active">Réservation</a></li>
+                    <li><a href="evenements.html">Événements</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+        </nav>
+
+        <!-- Hero Section -->
+        <section class="reservation-hero">
+            <div class="container">
+                <h2>Réservez votre expérience culinaire</h2>
+                <p>Garantissez votre table pour une soirée inoubliable de
+                    saveurs africaines authentiques</p>
+                <a href="#reservation-form" class="btn btn-primary">
+                    <i class="fas fa-calendar-alt"></i> Réserver maintenant
+                </a>
+            </div>
+        </section>
+
+        <!-- Features Section -->
+        <section class="features">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-clock"></i>
+                    </div>
+                    <h4>Réservation Instantanée</h4>
+                    <p>Confirmation immédiate de votre réservation par email et
+                        SMS</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h4>Annulation Gratuite</h4>
+                    <p>Annulez sans frais jusqu'à 2 heures avant votre
+                        réservation</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-user-friends"></i>
+                    </div>
+                    <h4>Groupes Bienvenus</h4>
+                    <p>Nous accueillons les groupes jusqu'à 30 personnes</p>
+                </div>
+
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-gift"></i>
+                    </div>
+                    <h4>Surprises Spéciales</h4>
+                    <p>Petite attention offerte pour les anniversaires et
+                        célébrations</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Main Reservation Section -->
+        <section id="reservation-form" class="reservation-section">
+            <div class="reservation-container">
+                <!-- Formulaire -->
+                <div class="form-section">
+                    <!-- Indicateur des étapes -->
+                    <div class="step-indicator">
+                        <div class="step active" data-step="1">
+                            <div class="step-number">1</div>
+                            <div class="step-label">Informations</div>
+                        </div>
+                        <div class="step" data-step="2">
+                            <div class="step-number">2</div>
+                            <div class="step-label">Date & Heure</div>
+                        </div>
+                        <div class="step" data-step="3">
+                            <div class="step-number">3</div>
+                            <div class="step-label">Confirmation</div>
+                        </div>
+                    </div>
+
+                    <!-- Formulaire principal -->
+                    <form id="reservationForm">
+                        <!-- Étape 1: Informations -->
+                        <div class="form-step active" id="step1">
+                            <h3><i class="fas fa-user-circle"></i> Vos
+                                Informations</h3>
+
+                            <div class="form-group">
+                                <label for="name">Nom complet <span
+                                        class="required">*</span></label>
+                                <input type="text" id="name"
+                                    class="form-control"
+                                    placeholder="Votre nom et prénom" required>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="email">Adresse email <span
+                                            class="required">*</span></label>
+                                    <input type="email" id="email"
+                                        class="form-control"
+                                        placeholder="votre@email.com" required>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="phone">Téléphone <span
+                                            class="required">*</span></label>
+                                    <input type="tel" id="phone"
+                                        class="form-control"
+                                        placeholder="+225 01 23 45 67 89"
+                                        required>
+                                </div>
+                            </div>
+
+                            <div class="form-actions">
+                                <div></div> <!-- Spacer -->
+                                <button type="button"
+                                    class="btn btn-primary next-step"
+                                    data-next="2">
+                                    Suivant <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Étape 2: Date et Heure -->
+                        <div class="form-step" id="step2">
+                            <h3><i class="fas fa-calendar-alt"></i> Date &
+                                Heure</h3>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="date">Date de réservation <span
+                                            class="required">*</span></label>
+                                    <div class="date-input-wrapper">
+                                        <input type="date" id="date"
+                                            class="form-control" required>
+                                        <i
+                                            class="fas fa-calendar-alt calendar-icon"></i>
+                                    </div>
+                                </div>
+
+                                <div class="form-group">
+                                    <label for="guests">Nombre de personnes
+                                        <span class="required">*</span></label>
+                                    <select id="guests" class="form-control"
+                                        required>
+                                        <option value>Sélectionnez</option>
+                                        <option value="1">1 personne</option>
+                                        <option value="2">2 personnes</option>
+                                        <option value="3">3 personnes</option>
+                                        <option value="4">4 personnes</option>
+                                        <option value="5">5 personnes</option>
+                                        <option value="6">6 personnes</option>
+                                        <option value="7-10">7-10
+                                            personnes</option>
+                                        <option value="10+">Plus de 10
+                                            personnes</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="time">Heure de réservation <span
+                                        class="required">*</span></label>
+                                <div class="time-slots">
+                                    <div class="time-slot"
+                                        data-time="11:30">11:30</div>
+                                    <div class="time-slot"
+                                        data-time="12:00">12:00</div>
+                                    <div class="time-slot"
+                                        data-time="12:30">12:30</div>
+                                    <div class="time-slot"
+                                        data-time="13:00">13:00</div>
+                                    <div class="time-slot"
+                                        data-time="13:30">13:30</div>
+                                    <div class="time-slot"
+                                        data-time="19:00">19:00</div>
+                                    <div class="time-slot"
+                                        data-time="19:30">19:30</div>
+                                    <div class="time-slot"
+                                        data-time="20:00">20:00</div>
+                                    <div class="time-slot"
+                                        data-time="20:30">20:30</div>
+                                    <div class="time-slot"
+                                        data-time="21:00">21:00</div>
+                                    <div class="time-slot"
+                                        data-time="21:30">21:30</div>
+                                    <div class="time-slot unavailable"
+                                        data-time="22:00">22:00</div>
+                                </div>
+                                <input type="hidden" id="time" required>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="occasion">Occasion spéciale
+                                    (optionnel)</label>
+                                <select id="occasion" class="form-control">
+                                    <option value>Sélectionnez une
+                                        occasion</option>
+                                    <option value="anniversaire">🎂
+                                        Anniversaire</option>
+                                    <option value="diner-romantique">💝 Dîner
+                                        romantique</option>
+                                    <option value="repas-affaires">💼 Repas
+                                        d'affaires</option>
+                                    <option value="reunion-famille">👨‍👩‍👧‍👦
+                                        Réunion de famille</option>
+                                    <option value="mariage">💍 Célébration de
+                                        mariage</option>
+                                    <option value="autre">🎉 Autre
+                                        célébration</option>
+                                </select>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="button"
+                                    class="btn btn-secondary prev-step"
+                                    data-prev="1">
+                                    <i class="fas fa-arrow-left"></i> Retour
+                                </button>
+                                <button type="button"
+                                    class="btn btn-primary next-step"
+                                    data-next="3">
+                                    Suivant <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Étape 3: Confirmation -->
+                        <div class="form-step" id="step3">
+                            <h3><i class="fas fa-check-circle"></i>
+                                Confirmation</h3>
+
+                            <div class="reservation-summary">
+                                <div class="summary-item">
+                                    <span class="label">Nom :</span>
+                                    <span class="value"
+                                        id="summary-name">-</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="label">Email :</span>
+                                    <span class="value"
+                                        id="summary-email">-</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="label">Téléphone :</span>
+                                    <span class="value"
+                                        id="summary-phone">-</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="label">Date :</span>
+                                    <span class="value"
+                                        id="summary-date">-</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="label">Heure :</span>
+                                    <span class="value"
+                                        id="summary-time">-</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="label">Nombre de personnes
+                                        :</span>
+                                    <span class="value"
+                                        id="summary-guests">-</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="label">Occasion :</span>
+                                    <span class="value"
+                                        id="summary-occasion">Aucune</span>
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="special-requests">Demandes spéciales
+                                    (optionnel)</label>
+                                <textarea id="special-requests"
+                                    class="form-control" rows="4"
+                                    placeholder="Allergies, préférences alimentaires, célébration spéciale..."></textarea>
+                            </div>
+
+                            <div class="form-checkbox">
+                                <input type="checkbox" id="newsletter"
+                                    name="newsletter">
+                                <label for="newsletter">Je souhaite recevoir les
+                                    nouveautés et offres spéciales du
+                                    MoonKitch</label>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="button"
+                                    class="btn btn-secondary prev-step"
+                                    data-prev="2">
+                                    <i class="fas fa-arrow-left"></i> Retour
+                                </button>
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-check"></i> Confirmer la
+                                    réservation
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Message de confirmation -->
+                        <div class="confirmation-message"
+                            id="confirmation-message">
+                            <div class="success-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <h3>Réservation confirmée !</h3>
+                            <p>Votre table a été réservée avec succès. Un email
+                                de confirmation vous a été envoyé.</p>
+                            <p><strong>Numéro de réservation : <span
+                                        id="reservation-number">MK-2025-001</span></strong></p>
+                            <p>Nous avons hâte de vous accueillir au MoonKitch
+                                !</p>
+                            <button type="button" class="btn btn-outline"
+                                id="new-reservation">
+                                <i class="fas fa-plus"></i> Nouvelle réservation
+                            </button>
+                        </div>
+                    </form>
+                </div>
+
+                <!-- Informations -->
+                <div class="info-section">
+                    <h3><i class="fas fa-info-circle"></i> Informations
+                        importantes</h3>
+
+                    <ul class="info-list">
+                        <li>
+                            <i class="fas fa-star"></i>
+                            <p><strong>Réservation recommandée</strong> -
+                                Surtout pour les week-ends et les soirées
+                                spéciales</p>
+                        </li>
+                        <li>
+                            <i class="fas fa-user-clock"></i>
+                            <p><strong>Arrivée</strong> - Veuillez arriver 10
+                                minutes avant l'heure réservée pour garantir
+                                votre table</p>
+                        </li>
+                        <li>
+                            <i class="fas fa-ban"></i>
+                            <p><strong>Annulation</strong> - Gratuite jusqu'à 2
+                                heures avant l'heure de réservation</p>
+                        </li>
+                        <li>
+                            <i class="fas fa-wheelchair"></i>
+                            <p><strong>Accessibilité</strong> - Restaurant
+                                entièrement accessible aux personnes à mobilité
+                                réduite</p>
+                        </li>
+                        <li>
+                            <i class="fas fa-child"></i>
+                            <p><strong>Enfants</strong> - Menu enfant disponible
+                                et chaises hautes sur demande</p>
+                        </li>
+                        <li>
+                            <i class="fas fa-paw"></i>
+                            <p><strong>Animaux</strong> - Chiens guides
+                                uniquement, les autres animaux ne sont pas
+                                acceptés</p>
+                        </li>
+                    </ul>
+
+                    <div class="contact-box">
+                        <h4>Préférez-vous téléphoner ?</h4>
+                        <p>Notre équipe est disponible pour vous aider</p>
+                        <a href="tel:+2250123456789" class="phone">
+                            <i class="fas fa-phone"></i> +225 27 21 00 000
+                        </a>
+                        <p>Du lundi au dimanche de 10h à 22h</p>
+                    </div>
+
+                    <div class="location-info">
+                        <h4><i class="fas fa-map-marker-alt"></i> Comment nous
+                            trouver</h4>
+                        <p><strong>Adresse :</strong> Angré, Cocody, Abidjan,
+                            Côte d'Ivoire</p>
+                        <p><strong>Bus / Taxi :</strong> Accessible par les
+                            lignes de bus principales de Cocody ou taxi</p>
+                        <a href="https://maps.google.com" target="_blank"
+                            class="btn btn-outline map-btn">
+                            <i class="fas fa-directions"></i> Itinéraire
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <div class="container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h4>Le MoonKitch</h4>
+                        <p>Depuis 2023, nous proposons une cuisine Africaine
+                            raffinée avec des influences internationales,
+                            préparée avec des produits frais et de saison.</p>
+                        <div class="social-icons">
+                            <a href="#"><i class="fab fa-facebook-f"></i></a>
+                            <a href="#"><i class="fab fa-instagram"></i></a>
+                            <a href="#"><i class="fab fa-twitter"></i></a>
+                            <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="footer-section">
+                        <h4>Horaires</h4>
+                        <ul>
+                            <li><i class="fas fa-clock"></i> Lundi - Vendredi:
+                                11h30 - 15h00, 19h00 - 23h00</li>
+                            <li><i class="fas fa-clock"></i> Samedi: 11h30 -
+                                23h30</li>
+                            <li><i class="fas fa-clock"></i> Dimanche: 11h30 -
+                                22h00</li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-section">
+                        <h4>Contact</h4>
+                        <ul>
+                            <li><i class="fas fa-map-marker-alt"></i> Angré,
+                                Cocody, Abidjan, Côte d'Ivoire</li>
+                            <li><i class="fas fa-phone"></i> +225 27 21 00
+                                000</li>
+                            <li><i class="fas fa-envelope"></i>
+                                contact@moonKitch.ci</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div class="copyright">
+                    <p>&copy; 2025 Le MoonKitch. Tous droits réservés.</p>
+                </div>
+            </div>
+        </footer>
+
+        <script src="script.js"></script>
+        <script src="reservation.js"></script>
+    </body>
+</html>

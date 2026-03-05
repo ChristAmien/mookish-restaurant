@@ -1,0 +1,515 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact - Le MoonKitch</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="contact.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-utensils"></i>
+                <div>
+                    <h1>Le MoonKitch</h1>
+                    <p>Cuisine Africaine & Internationale</p>
+                </div>
+            </div>
+            <div class="contact-info">
+                <p><i class="fas fa-phone"></i> +225 27 21 00 000</p>
+                <p><i class="fas fa-map-marker-alt"></i> Angré 8ème Tranche, Cocody, Abidjan, Côte d'Ivoire</p>
+                <p><i class="fas fa-clock"></i> Ouvert 7j/7 de 11h30 à 23h</p>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="menu.html">Notre Menu</a></li>
+                <li><a href="apropos.html">À Propos</a></li>
+                <li><a href="reservation.html">Réservation</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="contact.html" class="active">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="contact-hero">
+        <div class="container">
+            <h2>Contactez-nous</h2>
+            <p>Nous sommes à votre écoute pour toute question, réservation ou demande particulière</p>
+            <div class="hero-contact-info">
+                <div class="contact-badge">
+                    <i class="fas fa-phone"></i>
+                    <span>+225 27 21 00 000</span>
+                </div>
+                <div class="contact-badge">
+                    <i class="fas fa-envelope"></i>
+                    <span>contact@moonkitch.ci</span>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Features Section -->
+    <section class="contact-features">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-comments"></i>
+                    </div>
+                    <h4>Réponse Rapide</h4>
+                    <p>Nous répondons à vos messages dans les 24 heures</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-headset"></i>
+                    </div>
+                    <h4>Support Personnalisé</h4>
+                    <p>Notre équipe est disponible pour vous conseiller</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-calendar-check"></i>
+                    </div>
+                    <h4>Réservation Facile</h4>
+                    <p>Réservez directement en ligne ou par téléphone</p>
+                </div>
+                
+                <div class="feature-card">
+                    <div class="feature-icon">
+                        <i class="fas fa-star"></i>
+                    </div>
+                    <h4>Feedback Apprécié</h4>
+                    <p>Vos suggestions nous aident à nous améliorer</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Main Contact Section -->
+    <section class="main-contact-section">
+        <div class="container">
+            <div class="contact-container">
+                <!-- Formulaire de Contact -->
+                <div class="form-section">
+                    <div class="form-header">
+                        <h3><i class="fas fa-paper-plane"></i> Envoyez-nous un message</h3>
+                        <p>Remplissez le formulaire ci-dessous et nous vous répondrons rapidement</p>
+                    </div>
+                    
+                    <form id="contactForm">
+                        <!-- Étape 1: Informations -->
+                        <div class="form-step active" id="contact-step1">
+                            <h4><i class="fas fa-user-circle"></i> Vos Informations</h4>
+                            
+                            <div class="form-group">
+                                <label for="contact-name">Nom complet <span class="required">*</span></label>
+                                <input type="text" id="contact-name" class="form-control" placeholder="Votre nom et prénom" required>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contact-email">Adresse email <span class="required">*</span></label>
+                                    <input type="email" id="contact-email" class="form-control" placeholder="votre@email.com" required>
+                                </div>
+                                
+                                <div class="form-group">
+                                    <label for="contact-phone">Téléphone</label>
+                                    <input type="tel" id="contact-phone" class="form-control" placeholder="+225 01 23 45 67">
+                                </div>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <div></div>
+                                <button type="button" class="btn btn-primary next-step" data-next="2">
+                                    Suivant <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Étape 2: Message -->
+                        <div class="form-step" id="contact-step2">
+                            <h4><i class="fas fa-envelope"></i> Votre Message</h4>
+                            
+                            <div class="form-group">
+                                <label for="contact-subject">Sujet <span class="required">*</span></label>
+                                <select id="contact-subject" class="form-control" required>
+                                    <option value="">Sélectionnez un sujet</option>
+                                    <option value="reservation">📅 Réservation de table</option>
+                                    <option value="information">❓ Demande d'information</option>
+                                    <option value="event">🎉 Événement privé / Groupe</option>
+                                    <option value="allergy">⚠️ Allergies alimentaires</option>
+                                    <option value="feedback">💡 Feedback / Suggestion</option>
+                                    <option value="workshop">👨‍🍳 Atelier culinaire</option>
+                                    <option value="partnership">🤝 Proposition de partenariat</option>
+                                    <option value="catering">🍽️ Service traiteur</option>
+                                    <option value="other">📝 Autre demande</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contact-message">Message <span class="required">*</span></label>
+                                <textarea id="contact-message" class="form-control" rows="6" required placeholder="Décrivez votre demande en détail..."></textarea>
+                                <div class="char-count">
+                                    <span id="char-counter">0</span> / 1000 caractères
+                                </div>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-secondary prev-step" data-prev="1">
+                                    <i class="fas fa-arrow-left"></i> Retour
+                                </button>
+                                <button type="button" class="btn btn-primary next-step" data-next="3">
+                                    Suivant <i class="fas fa-arrow-right"></i>
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Étape 3: Confirmation -->
+                        <div class="form-step" id="contact-step3">
+                            <h4><i class="fas fa-check-circle"></i> Confirmation</h4>
+                            
+                            <div class="message-summary">
+                                <div class="summary-item">
+                                    <span class="label">Nom :</span>
+                                    <span class="value" id="summary-name">-</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="label">Email :</span>
+                                    <span class="value" id="summary-email">-</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="label">Téléphone :</span>
+                                    <span class="value" id="summary-phone">-</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="label">Sujet :</span>
+                                    <span class="value" id="summary-subject">-</span>
+                                </div>
+                                <div class="summary-item">
+                                    <span class="label">Message :</span>
+                                    <span class="value message-preview" id="summary-message">-</span>
+                                </div>
+                            </div>
+                            
+                            <div class="form-checkbox">
+                                <input type="checkbox" id="contact-newsletter" name="newsletter">
+                                <label for="contact-newsletter">Je souhaite m'abonner à la newsletter du MoonKitch</label>
+                            </div>
+                            
+                            <div class="form-actions">
+                                <button type="button" class="btn btn-secondary prev-step" data-prev="2">
+                                    <i class="fas fa-arrow-left"></i> Retour
+                                </button>
+                                <button type="submit" class="btn btn-primary">
+                                    <i class="fas fa-paper-plane"></i> Envoyer le message
+                                </button>
+                            </div>
+                        </div>
+                        
+                        <!-- Message de confirmation -->
+                        <div class="confirmation-message" id="contact-confirmation">
+                            <div class="success-icon">
+                                <i class="fas fa-check"></i>
+                            </div>
+                            <h4>Message envoyé !</h4>
+                            <p>Votre message a été envoyé avec succès. Nous vous répondrons dans les plus brefs délais.</p>
+                            <p><strong>Numéro de référence : <span id="message-ref">MSG-2024-001</span></strong></p>
+                            <button type="button" class="btn btn-outline" id="new-message">
+                                <i class="fas fa-plus"></i> Nouveau message
+                            </button>
+                        </div>
+                    </form>
+                </div>
+                
+                <!-- Informations de Contact -->
+                <div class="info-section">
+                    <div class="info-card">
+                        <h3><i class="fas fa-info-circle"></i> Informations de Contact</h3>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-map-marker-alt"></i>
+                            </div>
+                            <div class="method-details">
+                                <h4>Adresse</h4>
+                                <p>Angré 8ème Tranche<br>Cocody, Abidjan<br>Côte d'Ivoire</p>
+                                <a href="https://www.google.com/maps/place/Cocody,+Abidjan,+C%C3%B4te+d'Ivoire" target="_blank" class="btn btn-outline btn-small">
+                                    <i class="fas fa-directions"></i> Voir sur Google Maps
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-phone"></i>
+                            </div>
+                            <div class="method-details">
+                                <h4>Téléphone</h4>
+                                <p class="phone-number">+225 27 21 00 000</p>
+                                <p class="phone-number">+225 07 77 77 77 77 (WhatsApp)</p>
+                                <p class="phone-hours">Du lundi au dimanche<br>de 10h à 23h</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-envelope"></i>
+                            </div>
+                            <div class="method-details">
+                                <h4>Email</h4>
+                                <p><strong>Général :</strong> contact@moonkitch.ci</p>
+                                <p><strong>Réservations :</strong> reservations@moonkitch.ci</p>
+                                <p><strong>Événements :</strong> evenements@moonkitch.ci</p>
+                            </div>
+                        </div>
+                        
+                        <div class="contact-method">
+                            <div class="method-icon">
+                                <i class="fas fa-clock"></i>
+                            </div>
+                            <div class="method-details">
+                                <h4>Horaires d'ouverture</h4>
+                                <div class="hours-grid">
+                                    <div class="hours-day">Lun - Dim</div>
+                                    <div class="hours-time">11h30 - 23h00<br>Service continu</div>
+                                </div>
+                                <p class="small-text">* Dernière commande à 22h30</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3><i class="fas fa-subway"></i> Accès & Transport</h3>
+                        
+                        <div class="transport-item">
+                            <i class="fas fa-car"></i>
+                            <div>
+                                <h5>En voiture</h5>
+                                <p>Parking sécurisé gratuit pour nos clients<br>Angré 8ème Tranche, Cocody</p>
+                            </div>
+                        </div>
+                        
+                        <div class="transport-item">
+                            <i class="fas fa-bus"></i>
+                            <div>
+                                <h5>En bus</h5>
+                                <p>Lignes SOTRA : 26, 34, 42<br>Arrêt "Angré 8ème Tranche"</p>
+                            </div>
+                        </div>
+                        
+                        <div class="transport-item">
+                            <i class="fas fa-taxi"></i>
+                            <div>
+                                <h5>Taxis</h5>
+                                <p>Zone de taxis disponible à l'entrée<br>ou via application Yango, Uber</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card social-card">
+                        <h3><i class="fas fa-share-alt"></i> Suivez-nous</h3>
+                        <p>Rejoignez notre communauté sur les réseaux sociaux</p>
+                        <div class="social-links">
+                            <a href="#" class="social-link facebook">
+                                <i class="fab fa-facebook-f"></i> Facebook
+                            </a>
+                            <a href="#" class="social-link instagram">
+                                <i class="fab fa-instagram"></i> Instagram
+                            </a>
+                            <a href="#" class="social-link whatsapp">
+                                <i class="fab fa-whatsapp"></i> WhatsApp
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section class="faq-section">
+        <div class="container">
+            <div class="section-title">
+                <h3>Questions Fréquentes</h3>
+                <p>Trouvez rapidement des réponses à vos questions</p>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-card">
+                    <div class="faq-header">
+                        <i class="fas fa-question-circle"></i>
+                        <h4>Faut-il réserver à l'avance ?</h4>
+                    </div>
+                    <div class="faq-content">
+                        <p>Nous recommandons fortement de réserver, surtout pour les week-ends et les soirées. Vous pouvez réserver en ligne via notre site ou par téléphone au +225 27 21 00 000.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-card">
+                    <div class="faq-header">
+                        <i class="fas fa-question-circle"></i>
+                        <h4>Proposez-vous des options végétariennes ?</h4>
+                    </div>
+                    <div class="faq-content">
+                        <p>Oui, nous avons plusieurs plats végétariens traditionnels africains dans notre menu. N'hésitez pas à nous informer de vos préférences alimentaires lors de la réservation.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-card">
+                    <div class="faq-header">
+                        <i class="fas fa-question-circle"></i>
+                        <h4>Acceptez-vous les cartes de crédit ?</h4>
+                    </div>
+                    <div class="faq-content">
+                        <p>Oui, nous acceptons les principales cartes de crédit (Visa, MasterCard) ainsi que les paiements en espèces et via mobile money (Orange Money, MTN Mobile Money).</p>
+                    </div>
+                </div>
+                
+                <div class="faq-card">
+                    <div class="faq-header">
+                        <i class="fas fa-question-circle"></i>
+                        <h4>Pouvez-vous accueillir des groupes ?</h4>
+                    </div>
+                    <div class="faq-content">
+                        <p>Absolument ! Nous pouvons accueillir des groupes jusqu'à 50 personnes. Pour les groupes de plus de 10 personnes, merci de nous contacter à l'avance au +225 27 21 00 000.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-card">
+                    <div class="faq-header">
+                        <i class="fas fa-question-circle"></i>
+                        <h4>Proposez-vous un service de livraison ?</h4>
+                    </div>
+                    <div class="faq-content">
+                        <p>Oui, nous livrons dans tout Cocody et les communes voisines via nos partenaires de livraison. Consultez notre page menu pour les zones de livraison.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-card">
+                    <div class="faq-header">
+                        <i class="fas fa-question-circle"></i>
+                        <h4>Avez-vous un parking ?</h4>
+                    </div>
+                    <div class="faq-content">
+                        <p>Oui, nous disposons d'un parking sécurisé et gratuit pour nos clients, accessible à l'entrée du restaurant.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Map Section -->
+    <section class="interactive-map">
+        <div class="container">
+            <div class="map-header">
+                <h3><i class="fas fa-map-marked-alt"></i> Notre Localisation</h3>
+                <p>Venez nous découvrir au cœur de Cocody, Abidjan</p>
+            </div>
+            
+            <div class="map-wrapper">
+                <!-- Carte interactive (simulée) -->
+                <div class="map-container">
+                    <div class="map-placeholder">
+                        <img src="https://images.unsplash.com/photo-1592405381003-1c68d7744bf7?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Carte de localisation Cocody" style="width:100%; height:300px; object-fit:cover; border-radius:10px;">
+                        <div class="map-marker">
+                            <i class="fas fa-map-marker-alt"></i>
+                            <div class="marker-tooltip">
+                                <h5>Le MoonKitch</h5>
+                                <p>Angré 8ème Tranche<br>Cocody, Abidjan</p>
+                            </div>
+                        </div>
+                        <div class="map-actions">
+                            <a href="https://www.google.com/maps/place/Cocody,+Abidjan,+C%C3%B4te+d'Ivoire" target="_blank" class="btn btn-primary">
+                                <i class="fas fa-directions"></i> Ouvrir Google Maps
+                            </a>
+                            <a href="tel:+225272100000" class="btn btn-outline">
+                                <i class="fas fa-phone"></i> Nous appeler
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="location-info">
+                    <h4>Comment nous trouver</h4>
+                    <div class="direction-item">
+                        <i class="fas fa-location-arrow"></i>
+                        <div>
+                            <h5>Depuis le Plateau</h5>
+                            <p>Prendre le boulevard Clozel vers Cocody, puis tourner à droite vers Angré 8ème Tranche.</p>
+                        </div>
+                    </div>
+                    <div class="direction-item">
+                        <i class="fas fa-car"></i>
+                        <div>
+                            <h5>En voiture</h5>
+                            <p>Parking gratuit pour clients. Coordonnées GPS : 5.3595° N, 3.9927° W</p>
+                        </div>
+                    </div>
+                    <div class="direction-item">
+                        <i class="fas fa-taxi"></i>
+                        <div>
+                            <h5>En taxi</h5>
+                            <p>Dire "Angré 8ème Tranche, restaurant Le MoonKitch". Les chauffeurs connaissent bien.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Le MoonKitch</h4>
+                    <p>Depuis 2023, nous proposons une cuisine Africaine raffinée avec des influences internationales, préparée avec des produits frais et de saison.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-whatsapp"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Horaires</h4>
+                    <ul>
+                        <li><i class="fas fa-clock"></i> Lundi - Dimanche: 11h30 - 23h00</li>
+                        <li><i class="fas fa-clock"></i> Service continu</li>
+                        <li><i class="fas fa-clock"></i> Dernière commande: 22h30</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Angré 8ème Tranche, Cocody, Abidjan, Côte d'Ivoire</li>
+                        <li><i class="fas fa-phone"></i> +225 27 21 00 000</li>
+                        <li><i class="fas fa-envelope"></i> contact@moonkitch.ci</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Le MoonKitch. Tous droits réservés. | Cuisine Africaine & Internationale à Cocody, Abidjan</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+    <script src="contact.js"></script>
+</body>
+</html>

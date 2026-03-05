@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Le MoonKitch - Notre Menu</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-utensils"></i>
+                <div>
+                    <h1>Le MoonKitch</h1>
+                    <p>Cuisine Africaine & internationale</p>
+                </div>
+            </div>
+            <div class="contact-info">
+                <p><i class="fas fa-phone"></i> +225 27 21 00 000</p>
+                <p><i class="fas fa-map-marker-alt"></i> Cocody, Angré, Abidjan, Côte d'Ivoire</p>
+                <p><i class="fas fa-clock"></i> Ouvert 7j/7 de 11h30 à 23h</p>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="menu.html" class="active">Notre Menu</a></li>
+                <li><a href="apropos.html">À Propos</a></li>
+                <li><a href="reservation.html">Réservation</a></li>
+                <li><a href="evenements.html">Événements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="container">
+            <h2>Notre Menu Complet</h2>
+            <p>Découvrez notre sélection de plats africains préparés avec des ingrédients frais et de saison. Une cuisine traditionnelle qui ravira vos papilles.</p>
+        </div>
+    </section>
+    
+    <!-- Filtres -->
+    <div class="container">
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">Tous les plats</button>
+            <button class="filter-btn" data-filter="entrees">Entrées</button>
+            <button class="filter-btn" data-filter="plats">Plats principaux</button>
+            <button class="filter-btn" data-filter="desserts">Desserts</button>
+            <button class="filter-btn" data-filter="boissons">Boissons</button>
+        </div>
+    </div>
+    
+    <!-- Section Entrées -->
+    <section class="menu-section" id="entrees">
+        <div class="container">
+            <div class="section-title">
+                <h3>Entrées</h3>
+            </div>
+            
+            <div class="dishes-grid">
+                <!-- Entrée 1 -->
+                <div class="dish-card" data-category="entrees">
+                    <div class="dish-image" style="background-image: url('images/img-salade.jpg')"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Salade Africaine</h4>
+                            <span class="dish-price">3200 FCFA</span>
+                        </div>
+                        <p class="dish-description">Mélange de légumes frais avec avocat, tomates, oignon rouge et arachides grillées, assaisonné d'une vinaigrette au citron vert et gingembre.</p>
+                        <div class="dish-tags">
+                            <span class="tag">Légumes frais</span>
+                            <span class="tag vegetarien">Végétarien</span>
+                            <span class="tag populaire">Populaire</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Entrée 2 -->
+                <div class="dish-card" data-category="entrees">
+                    <div class="dish-image" style="background-image: url('images/img-saladedefruits.jpg');"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Salade de Fruits Tropicaux</h4>
+                            <span class="dish-price">5800 FCFA</span>
+                        </div>
+                        <p class="dish-description">Assortiment de fruits de saison : mangue, papaye, ananas, fruit de la passion et noix de coco fraîche, arrosé de jus de gingembre.</p>
+                        <div class="dish-tags">
+                            <span class="tag">Frais</span>
+                            <span class="tag vegetarien">Fait maison</span>
+                        </div>
+                    </div>
+                </div>
+                
+                <!-- Entrée 3 -->
+                <div class="dish-card" data-category="entrees">
+                    <div class="dish-image" style="background-image: url('images/img-brochette.jpg');"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Brochettes Suya</h4>
+                            <span class="dish-price">7000 FCFA</span>
+                        </div>
+                        <p class="dish-description">Brochettes de bœuf marinées aux épices suya (cacahuètes, gingembre, piment), grillées au charbon de bois et servies avec oignons crus.</p>
+                        <div class="dish-tags">
+                            <span class="tag">Viande</span>
+                            <span class="tag">Chaud</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Section Plats Principaux -->
+    <section class="menu-section" id="plats">
+        <div class="container">
+            <div class="section-title">
+                <h3>Plats Principaux</h3>
+            </div>
+            
+            <div class="dishes-grid">
+                <!-- Plat 1 -->
+                <div class="dish-card" data-category="plats">
+                    <div class="dish-image" style="background-image: url('images/img-saucegraine.jpg');"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Foutou Sauce Graine</h4>
+                            <span class="dish-price">5000 FCFA</span>
+                        </div>
+                        <p class="dish-description">Foutou de banane plantain pilée accompagné d'une sauce graine (sauce à base de graines de paliste) avec viande de bœuf et poisson fumé.</p>
+                        <div class="dish-tags">
+                            <span class="tag">Traditionnel</span>
+                            <span class="tag populaire">Populaire</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plat 2 -->
+                <div class="dish-card" data-category="plats">
+                    <div class="dish-image" style="background-image: url('images/img-foutou.png');"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Foutou Sauce Arachide</h4>
+                            <span class="dish-price">6000 FCFA</span>
+                        </div>
+                        <p class="dish-description">Foutou d'igname servi avec une riche sauce arachide contenant du poulet, de la viande et des légumes, parfumée aux feuilles de baobab.</p>
+                        <div class="dish-tags">
+                            <span class="tag">Onctueux</span>
+                            <span class="tag">Fait maison</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plat 3 -->
+                <div class="dish-card" data-category="plats">
+                    <div class="dish-image" style="background-image: url('images/img-wantché.jpg');"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Wantché</h4>
+                            <span class="dish-price">4500 FCFA</span>
+                        </div>
+                        <p class="dish-description">Bouillie de maïs fermenté servie chaude, accompagnée de sauce gombo et de viande au choix (poulet, bœuf ou poisson).</p>
+                        <div class="dish-tags">
+                            <span class="tag">Fermenté</span>
+                            <span class="tag">Traditionnel</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plat 4 -->
+                <div class="dish-card" data-category="plats">
+                    <div class="dish-image" style="background-image: url('images/img-placali.jpg');"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Placali Sauce Gombo</h4>
+                            <span class="dish-price">4000 FCFA</span>
+                        </div>
+                        <p class="dish-description">Pâte de manioc fermenté accompagnée d'une sauce gombo visqueuse au poisson fumé, viande et légumes frais.</p>
+                        <div class="dish-tags">
+                            <span class="tag">Poisson</span>
+                            <span class="tag">Traditionnel</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plat 5 -->
+                <div class="dish-card" data-category="plats">
+                    <div class="dish-image" style="background-image: url('images/img-rizjolof.jpg');"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Riz Jollof au Poulet</h4>
+                            <span class="dish-price">3500 FCFA</span>
+                        </div>
+                        <p class="dish-description">Riz cuisiné dans une sauce tomate épicée avec poulet, légumes et épices africaines, garni de plantains frits.</p>
+                        <div class="dish-tags">
+                            <span class="tag">Volaille</span>
+                            <span class="tag">Épicé</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Plat 6 -->
+                <div class="dish-card" data-category="plats">
+                    <div class="dish-image" style="background-image: url('images/img-alloco.png');"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Alloco avec Sauce Pimentée</h4>
+                            <span class="dish-price">2000 FCFA</span>
+                        </div>
+                        <p class="dish-description">Bananes plantains frites croustillantes servies avec une sauce tomate-piment maison et du thon grillé ou des œufs durs.</p>
+                        <div class="dish-tags">
+                            <span class="tag">Végétarien</span>
+                            <span class="tag">Rapide</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Section Desserts -->
+    <section class="menu-section" id="desserts">
+        <div class="container">
+            <div class="section-title">
+                <h3>Desserts</h3>
+            </div>
+            
+            <div class="dishes-grid">
+                <!-- Dessert 1 -->
+                <div class="dish-card" data-category="desserts">
+                    <div class="dish-image" style="background-image: url('images/img-crepe.png');"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Crêpe au Chocolat & Noix de Coco</h4>
+                            <span class="dish-price">3500 FCFA</span>
+                        </div>
+                        <p class="dish-description">Crêpes fines garnies de chocolat fondu et de noix de coco râpée, saupoudrées de sucre glace et accompagnées de fruits frais.</p>
+                        <div class="dish-tags">
+                            <span class="tag vegetarien">Végétarien</span>
+                            <span class="tag populaire">Populaire</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dessert 2 -->
+                <div class="dish-card" data-category="desserts">
+                    <div class="dish-image" style="background-image: url('images/img-gallete.png');"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Galettes de Manioc au Miel</h4>
+                            <span class="dish-price">1000 FCFA</span>
+                        </div>
+                        <p class="dish-description">Petites galettes croustillantes à base de manioc, parfumées à la vanille et servies avec du miel local et des amandes grillées.</p>
+                        <div class="dish-tags">
+                            <span class="tag vegetarien">Végétarien</span>
+                            <span class="tag">Traditionnel</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Dessert 3 -->
+                <div class="dish-card" data-category="desserts">
+                    <div class="dish-image" style="background-image: url('images/img-bolas.jpg');"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Beignets Africains "Puff-Puff"</h4>
+                            <span class="dish-price">1000 FCFA</span>
+                        </div>
+                        <p class="dish-description">Beignets moelleux à base de farine, levure et noix de muscade, saupoudrés de sucre et servis chauds.</p>
+                        <div class="dish-tags">
+                            <span class="tag vegetarien">Végétarien</span>
+                            <span class="tag">Classique</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Section Boissons -->
+    <section class="menu-section" id="boissons">
+        <div class="container">
+            <div class="section-title">
+                <h3>Boissons</h3>
+            </div>
+            
+            <div class="dishes-grid">
+                <!-- Boisson 1 -->
+                <div class="dish-card" data-category="boissons">
+                    <div class="dish-image" style="background-image: url('images/img-bissap.jpg');"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Jus de Bissap</h4>
+                            <span class="dish-price">1500 FCFA</span>
+                        </div>
+                        <p class="dish-description">Jus rafraîchissant à base de fleurs d'hibiscus, légèrement sucré et parfumé à la menthe fraîche, servi frais ou avec des glaçons.</p>
+                        <div class="dish-tags">
+                            <span class="tag">Rafraîchissant</span>
+                            <span class="tag">Traditionnel</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Boisson 2 -->
+                <div class="dish-card" data-category="boissons">
+                    <div class="dish-image" style="background-image: url('images/img-tamarin.jpg');"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Jus de Tamarin</h4>
+                            <span class="dish-price">2000 FCFA</span>
+                        </div>
+                        <p class="dish-description">Jus acidulé et sucré extrait des fruits du tamarin, riche en vitamines et parfait pour accompagner les plats épicés.</p>
+                        <div class="dish-tags">
+                            <span class="tag">Acidulé</span>
+                            <span class="tag populaire">Populaire</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Boisson 3 -->
+                <div class="dish-card" data-category="boissons">
+                    <div class="dish-image" style="background-image: url('images/img-citron.png');"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Citronnade Gingembre</h4>
+                            <span class="dish-price">2500 FCFA</span>
+                        </div>
+                        <p class="dish-description">Mélange rafraîchissant de jus de citron vert, gingembre frais râpé et sucre de canne, servi très frais.</p>
+                        <div class="dish-tags">
+                            <span class="tag vegetarien">Sans alcool</span>
+                            <span class="tag">Rafraîchissant</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Boisson 4 -->
+                <div class="dish-card" data-category="boissons">
+                    <div class="dish-image" style="background-image: url('images/img-passion.jpg');"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Jus de Fruit de la Passion</h4>
+                            <span class="dish-price">2500 FCFA</span>
+                        </div>
+                        <p class="dish-description">Jus exotique et parfumé à base de fruits de la passion frais, légèrement sucré et servi avec des graines croquantes.</p>
+                        <div class="dish-tags">
+                            <span class="tag vegetarien">Sans alcool</span>
+                            <span class="tag">Exotique</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Boisson 5 -->
+                <div class="dish-card" data-category="boissons">
+                    <div class="dish-image" style="background-image: url('images/img11.jpg');"></div>
+                    <div class="dish-content">
+                        <div class="dish-header">
+                            <h4 class="dish-name">Boissons Gazeuses</h4>
+                            <span class="dish-price">1000 FCFA</span>
+                        </div>
+                        <p class="dish-description">Coca, Fanta, Sprite et autres boissons gazeuses, servies bien fraîches.</p>
+                        <div class="dish-tags">
+                            <span class="tag">Classique</span>
+                            <span class="tag">Rafraîchissant</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Le MoonKitch</h4>
+                    <p>Depuis 2023, nous proposons une cuisine Africaine raffinée avec des influences internationales, préparée avec des produits frais et de saison.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Horaires</h4>
+                    <ul>
+                        <li><i class="fas fa-clock"></i> Lundi - Vendredi: 11h30 - 15h00, 19h00 - 23h00</li>
+                        <li><i class="fas fa-clock"></i> Samedi: 11h30 - 23h30</li>
+                        <li><i class="fas fa-clock"></i> Dimanche: 11h30 - 22h00</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Cocody, Angré, Abidjan, Côte d'Ivoire</li>
+                        <li><i class="fas fa-phone"></i> +225 27 21 00 000</li>
+                        <li><i class="fas fa-envelope"></i> contact@moonKitch.fr</li>
+                    </ul>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Le MoonKitch. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <script src="script.js"></script>
+</body>
+</html>

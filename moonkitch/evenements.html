@@ -1,0 +1,684 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Événements - Le MoonKitch</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="events.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="container header-content">
+            <div class="logo">
+                <i class="fas fa-utensils"></i>
+                <div>
+                    <h1>Le MoonKitch</h1>
+                    <p>Cuisine Africaine & Internationale</p>
+                </div>
+            </div>
+            <div class="contact-info">
+                <p><i class="fas fa-phone"></i> +225 27 21 00 000</p>
+                <p><i class="fas fa-map-marker-alt"></i> Angré 8ème Tranche, Cocody, Abidjan, Côte d'Ivoire</p>
+                <p><i class="fas fa-clock"></i> Ouvert 7j/7 de 11h30 à 23h</p>
+            </div>
+        </div>
+    </header>
+    
+    <!-- Navigation -->
+    <nav>
+        <div class="container">
+            <ul class="nav-links">
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="menu.html">Notre Menu</a></li>
+                <li><a href="apropos.html">À Propos</a></li>
+                <li><a href="reservation.html">Réservation</a></li>
+                <li><a href="evenements.html" class="active">Événements</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+    
+    <!-- Hero Section -->
+    <section class="events-hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>Nos Événements</h1>
+                <p class="hero-subtitle">Vivez des expériences culinaires uniques au MoonKitch</p>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <span class="stat-number">50+</span>
+                        <span class="stat-label">Événements organisés</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">1000+</span>
+                        <span class="stat-label">Participants satisfaits</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="stat-number">4.9</span>
+                        <span class="stat-label">Note moyenne</span>
+                    </div>
+                </div>
+                <div class="hero-buttons">
+                    <a href="#upcoming-events" class="btn btn-primary">
+                        <i class="fas fa-calendar-alt"></i> Événements à venir
+                    </a>
+                    <a href="#private-events" class="btn btn-secondary">
+                        <i class="fas fa-glass-cheers"></i> Événements privés
+                    </a>
+                </div>
+            </div>
+        </div>
+        <div class="hero-scroll">
+            <i class="fas fa-chevron-down"></i>
+        </div>
+    </section>
+    
+    <!-- Event Categories -->
+    <section class="event-categories">
+        <div class="container">
+            <div class="categories-grid">
+                <a href="#upcoming-events" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-calendar-star"></i>
+                    </div>
+                    <h3>Événements Publics</h3>
+                    <p>Soirées thématiques et expériences uniques</p>
+                </a>
+                
+                <a href="#workshops" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Ateliers Culinaires</h3>
+                    <p>Apprenez les secrets de la cuisine africaine</p>
+                </a>
+                
+                <a href="#private-events" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-users"></i>
+                    </div>
+                    <h3>Événements Privés</h3>
+                    <p>Organisez votre événement sur mesure</p>
+                </a>
+                
+                <a href="#calendar" class="category-card">
+                    <div class="category-icon">
+                        <i class="fas fa-calendar-days"></i>
+                    </div>
+                    <h3>Calendrier</h3>
+                    <p>Ne manquez aucun de nos événements</p>
+                </a>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Événements à venir -->
+    <section id="upcoming-events" class="upcoming-events">
+        <div class="container">
+            <div class="section-header">
+                <h2>Événements à Venir</h2>
+                <p>Réservez votre place pour ces expériences culinaires exceptionnelles</p>
+            </div>
+            
+            <div class="events-grid">
+                <div class="event-card featured">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Voyage Culinaire en Afrique de l'Ouest">
+                        <div class="event-badge">
+                            <span class="badge-text">Événement phare</span>
+                        </div>
+                        <div class="event-overlay">
+                            <span class="overlay-text">Places limitées</span>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-header">
+                            <div class="event-date">
+                                <span class="date-day">15</span>
+                                <span class="date-month">Déc</span>
+                                <span class="date-year">2024</span>
+                            </div>
+                            <div class="event-title">
+                                <h3>Voyage Culinaire en Afrique de l'Ouest</h3>
+                                <div class="event-meta">
+                                    <span><i class="fas fa-clock"></i> 19h00 - 23h00</span>
+                                    <span><i class="fas fa-user-friends"></i> 30 places</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="event-description">Une soirée immersive dédiée aux saveurs du Ghana, de la Côte d'Ivoire et du Sénégal. Menu dégustation de 5 plats accompagné d'explications sur les traditions culinaires.</p>
+                        <div class="event-features">
+                            <span class="feature"><i class="fas fa-utensils"></i> Menu dégustation</span>
+                            <span class="feature"><i class="fas fa-wine-glass-alt"></i> Boissons incluses</span>
+                            <span class="feature"><i class="fas fa-leaf"></i> Option végétarienne</span>
+                        </div>
+                        <div class="event-footer">
+                            <div class="event-price">
+                                <span class="price">49,000 FCFA</span>
+                                <span class="price-label">par personne</span>
+                            </div>
+                            <button class="btn btn-primary book-event" data-event="west-africa">
+                                <i class="fas fa-ticket-alt"></i> Réserver maintenant
+                            </button>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="event-card">
+                    <div class="event-image">
+                        <img src="https://images.unsplash.com/photo-1511379938547-c1f69419868d?ixlib=rb-4.0.3&auto=format&fit=crop&w=1200&q=80" alt="Soirée Jazz & Saveurs">
+                        <div class="event-badge">
+                            <span class="badge-text">Concert live</span>
+                        </div>
+                    </div>
+                    <div class="event-content">
+                        <div class="event-header">
+                            <div class="event-date">
+                                <span class="date-day">22</span>
+                                <span class="date-month">Déc</span>
+                                <span class="date-year">2024</span>
+                            </div>
+                            <div class="event-title">
+                                <h3>Soirée Jazz & Saveurs</h3>
+                                <div class="event-meta">
+                                    <span><i class="fas fa-clock"></i> 20h00 - Minuit</span>
+                                    <span><i class="fas fa-music"></i> 2 sets live</span>
+                                </div>
+                            </div>
+                        </div>
+                        <p class="event-description">Concert live du "African Jazz Trio" accompagné d'un menu spécial créé par notre chef. Ambiance chaleureuse garantie dans notre salle décorée aux couleurs des fêtes.</p>
+                        <div class="event-features">
+                            <span class="feature"><i class="fas fa-music"></i> Concert live</span>
+                            <span class="feature"><i class="fas fa-utensils"></i> Menu spécial</span>
+                            <span class="feature"><i class="fas fa-glass-cheers"></i> Cocktail de bienvenue</span>
+                        </div>
+                        <div class="event-footer">
+                            <div class="event-price">
+                                <span class="price">42,250 FCFA</span>
+                                <span class="price-label">concert & dîner</span>
+                            </div>
+                            <button class="btn btn-primary book-event" data-event="jazz-night">
+                                <i class="fas fa-ticket-alt"></i> Réserver maintenant
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="events-filter">
+                <div class="filter-buttons">
+                    <button class="filter-btn active" data-filter="all">Tous</button>
+                    <button class="filter-btn" data-filter="gastronomie">Gastronomie</button>
+                    <button class="filter-btn" data-filter="musique">Musique</button>
+                    <button class="filter-btn" data-filter="atelier">Atelier</button>
+                    <button class="filter-btn" data-filter="fete">Fête</button>
+                </div>
+                <div class="filter-search">
+                    <input type="text" placeholder="Rechercher un événement..." id="event-search">
+                    <i class="fas fa-search"></i>
+                </div>
+            </div>
+            
+            <div class="events-list" id="eventsList">
+                <!-- Les événements seront ajoutés dynamiquement par JavaScript -->
+            </div>
+        </div>
+    </section>
+    
+    <!-- Ateliers Culinaires -->
+    <section id="workshops" class="workshops-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Ateliers Culinaires</h2>
+                <p>Apprenez les secrets de la cuisine africaine avec notre chef expert</p>
+            </div>
+            
+            <div class="workshops-grid">
+                <div class="workshop-card">
+                    <div class="workshop-header">
+                        <div class="workshop-icon">
+                            <i class="fas fa-mortar-pestle"></i>
+                        </div>
+                        <div class="workshop-title">
+                            <h3>Atelier Sauces Africaines</h3>
+                            <span class="workshop-date">10 Janvier 2025</span>
+                        </div>
+                    </div>
+                    <div class="workshop-content">
+                        <p class="workshop-description">Apprenez à préparer 3 sauces traditionnelles : sauce graine, sauce arachide et sauce gombo. Découvrez les secrets des épices et des techniques de préparation.</p>
+                        <div class="workshop-details">
+                            <div class="detail">
+                                <i class="fas fa-clock"></i>
+                                <span>Durée : 3 heures</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-user-friends"></i>
+                                <span>12 participants max</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-money-bill"></i>
+                                <span>78,000 FCFA par personne</span>
+                            </div>
+                        </div>
+                        <div class="workshop-includes">
+                            <h4>Ce qui est inclus :</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Matériel et ingrédients</li>
+                                <li><i class="fas fa-check"></i> Livret de recettes</li>
+                                <li><i class="fas fa-check"></i> Dégustation des préparations</li>
+                                <li><i class="fas fa-check"></i> Diplôme de participation</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-outline book-workshop" data-workshop="sauces">
+                            <i class="fas fa-user-plus"></i> S'inscrire à l'atelier
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="workshop-card">
+                    <div class="workshop-header">
+                        <div class="workshop-icon">
+                            <i class="fas fa-cookie-bite"></i>
+                        </div>
+                        <div class="workshop-title">
+                            <h3>Atelier Pâtisserie Africaine</h3>
+                            <span class="workshop-date">24 Janvier 2025</span>
+                        </div>
+                    </div>
+                    <div class="workshop-content">
+                        <p class="workshop-description">Découvrez les desserts africains : beignets puff-puff, galettes de manioc et gâteau à la noix de coco. Techniques de pâtisserie traditionnelle adaptée à la maison.</p>
+                        <div class="workshop-details">
+                            <div class="detail">
+                                <i class="fas fa-clock"></i>
+                                <span>Durée : 2.5 heures</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-user-friends"></i>
+                                <span>10 participants max</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-money-bill"></i>
+                                <span>61,750 FCFA par personne</span>
+                            </div>
+                        </div>
+                        <div class="workshop-includes">
+                            <h4>Ce qui est inclus :</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Tout le matériel nécessaire</li>
+                                <li><i class="fas fa-check"></i> Boîte à emporter</li>
+                                <li><i class="fas fa-check"></i> Recettes détaillées</li>
+                                <li><i class="fas fa-check"></i> Assistance du chef</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-outline book-workshop" data-workshop="patisserie">
+                            <i class="fas fa-user-plus"></i> S'inscrire à l'atelier
+                        </button>
+                    </div>
+                </div>
+                
+                <div class="workshop-card">
+                    <div class="workshop-header">
+                        <div class="workshop-icon">
+                            <i class="fas fa-cocktail"></i>
+                        </div>
+                        <div class="workshop-title">
+                            <h3>Atelier Cocktails Africains</h3>
+                            <span class="workshop-date">7 Février 2025</span>
+                        </div>
+                    </div>
+                    <div class="workshop-content">
+                        <p class="workshop-description">Créez des cocktails à base de jus traditionnels africains avec notre barman expert. Découvrez les associations de saveurs et les techniques de mixologie.</p>
+                        <div class="workshop-details">
+                            <div class="detail">
+                                <i class="fas fa-clock"></i>
+                                <span>Durée : 2 heures</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-user-friends"></i>
+                                <span>8 participants max</span>
+                            </div>
+                            <div class="detail">
+                                <i class="fas fa-money-bill"></i>
+                                <span>55,250 FCFA par personne</span>
+                            </div>
+                        </div>
+                        <div class="workshop-includes">
+                            <h4>Ce qui est inclus :</h4>
+                            <ul>
+                                <li><i class="fas fa-check"></i> Équipement de bar complet</li>
+                                <li><i class="fas fa-check"></i> Ingrédients premium</li>
+                                <li><i class="fas fa-check"></i> Dégustation des cocktails</li>
+                                <li><i class="fas fa-check"></i> Guide des cocktails</li>
+                            </ul>
+                        </div>
+                        <button class="btn btn-outline book-workshop" data-workshop="cocktails">
+                            <i class="fas fa-user-plus"></i> S'inscrire à l'atelier
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Événements Privés -->
+    <section id="private-events" class="private-events">
+        <div class="container">
+            <div class="section-header">
+                <h2>Événements Privés</h2>
+                <p>Transformez votre célébration en moment inoubliable</p>
+            </div>
+            
+            <div class="private-events-content">
+                <div class="private-info">
+                    <div class="info-card">
+                        <h3><i class="fas fa-star"></i> Pourquoi choisir le MoonKitch ?</h3>
+                        <p>Notre restaurant offre l'ambiance parfaite pour vos événements spéciaux. Avec une capacité jusqu'à 80 personnes, notre équipe s'adapte à tous vos besoins.</p>
+                        
+                        <div class="features-grid">
+                            <div class="feature">
+                                <i class="fas fa-users"></i>
+                                <h4>Capacité flexible</h4>
+                                <p>De 10 à 80 personnes selon vos besoins</p>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-utensils"></i>
+                                <h4>Menu personnalisé</h4>
+                                <p>Création d'un menu sur mesure avec notre chef</p>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-palette"></i>
+                                <h4>Décoration sur mesure</h4>
+                                <p>Ambiance adaptée à votre thème et style</p>
+                            </div>
+                            <div class="feature">
+                                <i class="fas fa-headphones"></i>
+                                <h4>Équipement complet</h4>
+                                <p>Sonorisation, écran, projecteur disponibles</p>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="info-card">
+                        <h3><i class="fas fa-calendar-check"></i> Types d'événements</h3>
+                        <div class="event-types">
+                            <div class="event-type">
+                                <i class="fas fa-birthday-cake"></i>
+                                <div>
+                                    <h4>Anniversaires</h4>
+                                    <p>Célébrez votre anniversaire dans une ambiance chaleureuse</p>
+                                </div>
+                            </div>
+                            <div class="event-type">
+                                <i class="fas fa-handshake"></i>
+                                <div>
+                                    <h4>Événements d'entreprise</h4>
+                                    <p>Séminaires, lancements de produits, soirées d'entreprise</p>
+                                </div>
+                            </div>
+                            <div class="event-type">
+                                <i class="fas fa-heart"></i>
+                                <div>
+                                    <h4>Célébrations familiales</h4>
+                                    <p>Mariages, baptêmes, fêtes de famille</p>
+                                </div>
+                            </div>
+                            <div class="event-type">
+                                <i class="fas fa-graduation-cap"></i>
+                                <div>
+                                    <h4>Cérémonies</h4>
+                                    <p>Remises de diplômes, retraites, cérémonies</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="private-form">
+                    <div class="form-card">
+                        <h3><i class="fas fa-file-signature"></i> Demande de devis</h3>
+                        <p>Remplissez ce formulaire et notre équipe vous contactera dans les 24h pour préparer votre événement sur mesure.</p>
+                        
+                        <form id="privateEventForm">
+                            <div class="form-group">
+                                <label for="event-type">Type d'événement *</label>
+                                <select id="event-type" required>
+                                    <option value="">Sélectionnez</option>
+                                    <option value="anniversaire">Anniversaire</option>
+                                    <option value="entreprise">Événement d'entreprise</option>
+                                    <option value="mariage">Mariage</option>
+                                    <option value="famille">Réunion de famille</option>
+                                    <option value="autre">Autre</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="event-date">Date prévue *</label>
+                                    <input type="date" id="event-date" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="event-guests">Nombre de personnes *</label>
+                                    <input type="number" id="event-guests" min="10" max="80" required>
+                                </div>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="event-budget">Budget estimé (optionnel)</label>
+                                <select id="event-budget">
+                                    <option value="">Sélectionnez une fourchette</option>
+                                    <option value="650000-1300000">650,000 - 1,300,000 FCFA</option>
+                                    <option value="1300000-3250000">1,300,000 - 3,250,000 FCFA</option>
+                                    <option value="3250000-6500000">3,250,000 - 6,500,000 FCFA</option>
+                                    <option value="6500000+">Plus de 6,500,000 FCFA</option>
+                                </select>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="event-notes">Notes supplémentaires</label>
+                                <textarea id="event-notes" rows="4" placeholder="Thème spécifique, besoins particuliers, allergies alimentaires..."></textarea>
+                            </div>
+                            
+                            <div class="form-group">
+                                <label for="contact-name">Votre nom *</label>
+                                <input type="text" id="contact-name" required>
+                            </div>
+                            
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="contact-email">Email *</label>
+                                    <input type="email" id="contact-email" required>
+                                </div>
+                                <div class="form-group">
+                                    <label for="contact-phone">Téléphone *</label>
+                                    <input type="tel" id="contact-phone" required>
+                                </div>
+                            </div>
+                            
+                            <button type="submit" class="btn btn-primary btn-block">
+                                <i class="fas fa-paper-plane"></i> Envoyer la demande
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Calendrier Interactif -->
+    <section id="calendar" class="calendar-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Calendrier des Événements</h2>
+                <p>Planifiez votre visite et ne manquez aucun événement</p>
+            </div>
+            
+            <div class="calendar-container">
+                <div class="calendar-header">
+                    <button class="calendar-nav" id="prev-month">
+                        <i class="fas fa-chevron-left"></i>
+                    </button>
+                    <h3 id="current-month">Décembre 2024</h3>
+                    <button class="calendar-nav" id="next-month">
+                        <i class="fas fa-chevron-right"></i>
+                    </button>
+                </div>
+                
+                <div class="calendar-grid">
+                    <div class="calendar-weekdays">
+                        <div class="weekday">Lun</div>
+                        <div class="weekday">Mar</div>
+                        <div class="weekday">Mer</div>
+                        <div class="weekday">Jeu</div>
+                        <div class="weekday">Ven</div>
+                        <div class="weekday">Sam</div>
+                        <div class="weekday">Dim</div>
+                    </div>
+                    
+                    <div class="calendar-days" id="calendar-days">
+                        <!-- Les jours seront générés dynamiquement par JavaScript -->
+                    </div>
+                </div>
+                
+                <div class="calendar-legend">
+                    <div class="legend-item">
+                        <span class="legend-color event-public"></span>
+                        <span>Événement public</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color event-workshop"></span>
+                        <span>Atelier culinaire</span>
+                    </div>
+                    <div class="legend-item">
+                        <span class="legend-color event-private"></span>
+                        <span>Événement privé</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="upcoming-list">
+                <h3><i class="fas fa-list-ul"></i> Prochains événements</h3>
+                <div class="events-timeline" id="events-timeline">
+                    <!-- Les événements à venir seront ajoutés dynamiquement -->
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- FAQ Section -->
+    <section class="events-faq">
+        <div class="container">
+            <div class="section-header">
+                <h2>Questions Fréquentes</h2>
+                <p>Trouvez rapidement des réponses à vos questions</p>
+            </div>
+            
+            <div class="faq-grid">
+                <div class="faq-card">
+                    <div class="faq-question">
+                        <h4><i class="fas fa-question-circle"></i> Comment réserver un événement ?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Vous pouvez réserver directement en ligne via les boutons "Réserver" sur chaque événement, ou nous contacter par téléphone au +225 27 21 00 000. Pour les événements privés, utilisez notre formulaire de demande de devis.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-card">
+                    <div class="faq-question">
+                        <h4><i class="fas fa-question-circle"></i> Peut-on annuler une réservation ?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oui, les annulations sont acceptées jusqu'à 48 heures avant l'événement pour un remboursement complet. Entre 48 et 24 heures, 50% du montant vous sera remboursé. Moins de 24 heures, aucun remboursement n'est possible.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-card">
+                    <div class="faq-question">
+                        <h4><i class="fas fa-question-circle"></i> Les événements sont-ils accessibles aux végétariens ?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Absolument ! Tous nos événements proposent des options végétariennes. Veuillez nous informer de vos préférences alimentaires lors de la réservation pour que nous puissions adapter le menu.</p>
+                    </div>
+                </div>
+                
+                <div class="faq-card">
+                    <div class="faq-question">
+                        <h4><i class="fas fa-question-circle"></i> Peut-on privatiser le restaurant ?</h4>
+                        <i class="fas fa-chevron-down"></i>
+                    </div>
+                    <div class="faq-answer">
+                        <p>Oui, le restaurant peut être privatisé pour des événements de 10 à 80 personnes. Contactez-nous pour discuter de vos besoins et obtenir un devis personnalisé.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h4>Le MoonKitch</h4>
+                    <p>Depuis 2023, nous proposons une cuisine Africaine raffinée avec des influences internationales, préparée avec des produits frais et de saison.</p>
+                    <div class="social-icons">
+                        <a href="#"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#"><i class="fab fa-instagram"></i></a>
+                        <a href="#"><i class="fab fa-twitter"></i></a>
+                        <a href="#"><i class="fab fa-tripadvisor"></i></a>
+                    </div>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Horaires</h4>
+                    <ul>
+                        <li><i class="fas fa-clock"></i> Lundi - Vendredi: 11h30 - 15h00, 19h00 - 23h00</li>
+                        <li><i class="fas fa-clock"></i> Samedi: 11h30 - 23h30</li>
+                        <li><i class="fas fa-clock"></i> Dimanche: 11h30 - 22h00</li>
+                    </ul>
+                </div>
+                
+                <div class="footer-section">
+                    <h4>Contact Événements</h4>
+                    <ul>
+                        <li><i class="fas fa-map-marker-alt"></i> Angré 8ème Tranche, Cocody, Abidjan, Côte d'Ivoire</li>
+                        <li><i class="fas fa-phone"></i> +225 27 21 00 000</li>
+                        <li><i class="fas fa-envelope"></i> evenements@moonKitch.ci</li>
+                    </ul>
+                    <div class="footer-buttons">
+                        <a href="reservation.html" class="btn btn-small btn-primary">Réserver</a>
+                        <a href="contact.html" class="btn btn-small btn-outline">Nous contacter</a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="copyright">
+                <p>&copy; 2025 Le MoonKitch. Tous droits réservés.</p>
+            </div>
+        </div>
+    </footer>
+    
+    <!-- Modal de réservation -->
+    <div class="modal" id="bookingModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3 id="modalTitle">Réserver cet événement</h3>
+                <button class="modal-close">&times;</button>
+            </div>
+            <div class="modal-body">
+                <form id="bookingForm">
+                    <!-- Le contenu sera rempli dynamiquement par JavaScript -->
+                </form>
+            </div>
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+    <script src="events.js"></script>
+</body>
+</html>
